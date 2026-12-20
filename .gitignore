@@ -1,0 +1,15 @@
+# dados de uso restrito e arquivos gerados
+data/*.xls
+data/*.xlsx
+resultados/
+
+# bibliotecas de terceiros (nao distribuidas)
+bin/*.dll
+
+# ambiente
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.venv/

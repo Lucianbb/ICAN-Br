@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Se usar este código ou os dados auxiliares, cite a tese e este repositório."
+title: "ICAN-Br: código e dados auxiliares da tese"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Bejan"
+    given-names: "Lucian Bogdan"
+    affiliation: "Universidade Federal Rural de Pernambuco, Departamento de Estatística e Informática"
+license: MIT
+repository-code: "https://github.com/USUARIO/icanbr"   # SUBSTITUIR pelo endereço real
+doi: "10.5281/zenodo.0000000"                            # SUBSTITUIR pelo DOI do Zenodo
+keywords:
+  - números-índice
+  - commodities agrícolas
+  - Valor Bruto da Produção
+  - entropia de permutação
+  - análise de flutuação destendenciada multifractal
+preferred-citation:
+  type: thesis
+  title: "Índice de Commodities Agrícolas Nacional - Brasil (ICAN-Br): proposta e métodos de análise de complexidade"
+  authors:
+    - family-names: "Bejan"
+      given-names: "Lucian Bogdan"
+  year: 2027
+  thesis-type: "Tese para promoção a Professor Titular"
+  institution:
+    name: "Universidade Federal Rural de Pernambuco"
+  location: "Recife"
